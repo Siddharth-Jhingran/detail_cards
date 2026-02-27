@@ -18,7 +18,8 @@ form{
 .card{
   width: 250px;
   height: 300px;
-  background-image:linear-gradient(-45deg, #ff0000, #ffffff,  #ff00c8);
+  /* background-image:linear-gradient(-45deg, #ff0000, #ffffff,  #ff00c8); */
+  background-image: url('https://images.unsplash.com/photo-1636131233122-984ce2c633ad?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxjb2xsZWN0aW9uLXBhZ2V8MnwyNDA2ODQyfHxlbnwwfHx8fHw%3D');
   border-radius: 30px;
   display: flex;
   flex-direction: column;
